@@ -1,7 +1,7 @@
 {
-  "version": "ota-320-3e98a6f",
-  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-320-3e98a6f/bundle.zip",
-  "sha256": "0d9846aef355e4f5ad8716613f117ec859756bcaa16f60cbb801aef68b33290e",
+  "version": "ota-321-78cb0dd",
+  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-321-78cb0dd/bundle.zip",
+  "sha256": "8281eb72b8c4fef55255f81a0c57620e1385d705cdce6998069b67b257154e10",
   "versionNativeMin": 3,
-  "heureBuild": 1796439578000
+  "heureBuild": 1796439726000
 }
