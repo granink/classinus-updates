@@ -1,7 +1,7 @@
 {
-  "version": "ota-338-6d8a1c0",
-  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-338-6d8a1c0/bundle.zip",
-  "sha256": "bef76ad8919f0305f9653913ccebccfb78687dbbd210f3014f036baf6d858a66",
+  "version": "ota-339-ef65818",
+  "url": "https://github.com/petitboura/classinus-updates/releases/download/ota-339-ef65818/bundle.zip",
+  "sha256": "82b0be9ab830c9cf4e02c9124ce3c3bd3ff5cd10e70512d561ecf8945957cda0",
   "versionNativeMin": 3,
-  "heureBuild": 1796517519000
+  "heureBuild": 1796518237000
 }
